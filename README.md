@@ -1,41 +1,48 @@
 # 🔍 Lost & Found – Intelligent Campus System
 
-\<p align="center">   \<a href="[https://harshitakumar10.github.io/LostAndFound/](https://harshitakumar10.github.io/LostAndFound/)">     \<img src="[https://img.shields.io/badge/🌐\_Live_Demo-Click_Here-2ea44f?style=for-the-badge](https://img.shields.io/badge/🌐_Live_Demo-Click_Here-2ea44f?style=for-the-badge)" />   \</a> \</p>
+<p align="center">
+  <a href="https://harshitakumar10.github.io/LostAndFound/">
+    <img src="https://img.shields.io/badge/LIVE%20DEMO-Visit%20Website-brightgreen?style=for-the-badge" alt="Live Demo">
+  </a>
+</p>
 
-## 📌 About Project
+## 📌 About the Project
 
-Lost & Found – Intelligent Campus System is a user-friendly website designed to help people report lost belongings and find misplaced items within a campus environment.
+Lost & Found – Intelligent Campus System is a web-based platform designed to help people report lost belongings and discover misplaced items within a campus environment.
 
-The project aims to make the lost-and-found process easier, more accessible, and efficient through a simple digital platform.
+It provides a simple and accessible digital solution to make the lost-and-found process easier, faster, and more organized.
 
 ## 🌐 Live Website
 
-👉 [Click Here to Open Lost & Found Website](https://harshitakumar10.github.io/LostAndFound/)
+🔗 **[Click Here to Visit the Website](https://harshitakumar10.github.io/LostAndFound/)**
 
 ## ✨ Features
 
-- Lost and found item management
 - Simple and user-friendly interface
-- Campus-focused solution
-- Easy access through a live website
+- Lost and found item reporting
+- Helps users locate misplaced belongings
+- Campus-oriented digital solution
+- Accessible through a live website
 
-## 💻 Technologies Used
+## 🛠️ Technologies Used
 
 - HTML
 - CSS
 - JavaScript
 
-## 📂 Project Files
+## 📁 Project Structure
 
-- `index.html` – Main website
+- `index.html` – Main website file
 - `Lost and Found – Intelligent Campus System.md` – Project documentation
 
-## 🚀 Project Demo
+## 🚀 Live Demo
 
-Visit the live website to explore the Lost & Found system.
+Explore the deployed project here:
+
+👉 https://harshitakumar10.github.io/LostAndFound/
 
 ---
 
-\<p align="center">
-&#x20; Made with ❤️ for a smarter campus
-\</p>
+<p align="center">
+  Made with ❤️ for a smarter campus
+</p>
